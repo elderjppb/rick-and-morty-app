@@ -3,6 +3,8 @@
 Aplicação em React que consome a [Rick and Morty API](https://rickandmortyapi.com) para
 explorar personagens, episódios e localizações da série, com uma lista de favoritos.
 
+App online: https://rick-and-morty-app-eosin-xi.vercel.app
+
 ## Páginas
 
 - **Personagens** — lista todos os personagens, com busca por nome, filtro por status
